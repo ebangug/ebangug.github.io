@@ -7,8 +7,8 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b0d10">
   <meta name="description"
-    content="Frederick Stephen Bangug, senior software engineer and OnePropertee co-founder. Selected work in marketplaces, payments, and production web applications.">
-  <title>Frederick Stephen Bangug · Software Engineer</title>
+    content="Frederick Stephen Bangug is a senior software engineer and full-stack developer with 20+ years of experience in marketplaces, payments, and enterprise web applications.">
+  <title>Frederick Stephen Bangug · Senior Software Engineer | Full-stack Developer</title>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
   <style>
@@ -375,6 +375,17 @@
       padding-left: 1.5rem;
     }
 
+    @media (width > 900px) {
+      .project dl div:nth-child(3n + 1) {
+        border-left: 0;
+        padding-left: 0;
+      }
+
+      .project dl div:nth-child(n + 4) {
+        border-top: 1px solid var(--line);
+      }
+    }
+
     .project dt {
       color: var(--accent);
       font-size: .9rem;
@@ -427,7 +438,7 @@
       font-size: .9rem;
     }
 
-    .job time {
+    .job-dates {
       color: var(--muted);
       font-family: var(--mono);
       font-size: .78rem;
@@ -470,9 +481,28 @@
     }
 
     .skill-card span {
+      margin-top: auto;
+      overflow-wrap: anywhere;
       color: #c7ced6;
       font-size: .82rem;
       font-weight: 700;
+    }
+
+    .skill-categories {
+      display: grid;
+      gap: .75rem;
+      margin-top: 1.5rem;
+      color: var(--muted);
+    }
+
+    .skill-categories dt {
+      display: inline;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .skill-categories dd {
+      display: inline;
     }
 
     .education {
@@ -618,7 +648,7 @@
         grid-template-columns: 1fr auto;
       }
 
-      .job time {
+      .job-dates {
         grid-column: 2;
         grid-row: 1;
       }
@@ -723,11 +753,11 @@
         </div>
       </div>
       <div class="hero-aside">
-        <p class="availability mono">Summary</p>
+        <p class="availability mono">Senior Software Engineer | Full-stack Developer</p>
         <p>I’m a Senior Software Engineer with over 20 years of experience building and maintaining production web
-          applications. I specialize in frontend and backend development, API integrations, and system architecture
-          using PHP, Laravel, MeteorJS and ReactJS. My work spans online marketplaces, payment integration, in-platform
-          currencies, and subscription platforms, with a focus on performance and maintainable code.</p>
+          applications, including marketplaces, payment and subscription systems, and enterprise tools. I work across
+          frontend and backend development, API integrations, and system architecture, with experience in legacy
+          application modernization, cloud infrastructure, and database performance optimization.</p>
         <div class="links">
           <a class="button" href="#work">View my work</a>
         </div>
@@ -737,7 +767,7 @@
     <section class="project wrap" id="work" aria-labelledby="featured-title">
       <div class="project-head">
         <div>
-          <p class="mono eyebrow">Recent work · 2018—present</p>
+          <p class="mono eyebrow">Recent work · Oct 2018–Dec 2026</p>
           <h2 id="featured-title">OnePropertee</h2>
         </div>
         <p class="project-summary">I co-founded a real estate platform that connects property buyers, sellers, and
@@ -753,12 +783,28 @@
         </div>
         <div>
           <dt>LeadCoins, packages &amp; subscriptions</dt>
-          <dd>Built a virtual credit system for buyer inquiries, recurring subscriptions, and automatic credit
-            allocation.</dd>
+          <dd>Built a virtual credit system for buyer inquiries, including package purchases, cart and checkout, and
+            recurring subscriptions that automatically allocate credits.</dd>
         </div>
         <div>
           <dt>OnePartnership</dt>
-          <dd>Implemented commission-sharing workflows that connect licensed professionals with qualified buyers.</dd>
+          <dd>Built a commission-sharing program that connects licensed real estate professionals with qualified
+            buyers.</dd>
+        </div>
+        <div>
+          <dt>Seller scoring &amp; buyer lead routing</dt>
+          <dd>Ranked sellers using behavior and transaction signals to prioritize buyer leads. Used a database-backed
+            event queue and scheduled batches to deduplicate events and recalculate scores.</dd>
+        </div>
+        <div>
+          <dt>Customer lifecycle automation</dt>
+          <dd>Scheduled stage-specific processing to automate lifecycle status updates and improve operational
+            tracking.</dd>
+        </div>
+        <div>
+          <dt>Partner onboarding</dt>
+          <dd>Automated OnePartnership onboarding with contract generation, e-signature verification, and membership
+            activation upon approval.</dd>
         </div>
       </dl>
       <div class="links"><a class="button" href="https://onepropertee.com/" target="_blank">Visit OnePropertee ↗</a>
@@ -774,39 +820,41 @@
         <article class="job">
           <div>
             <h3>OnePropertee</h3>
-            <p class="job-role">Software Engineer &amp; Co-founder</p>
+            <p class="job-role">Full-Stack JavaScript Developer / Co-founder</p>
           </div>
-          <time datetime="2018">2018—present</time>
-          <p class="job-description">Own technical strategy and full-stack development for a real estate marketplace,
-            including in-platform currencies, subscriptions, payments, database architecture, and performance.</p>
+          <p class="job-dates"><time datetime="2018-10">Oct 2018</time>–<time datetime="2026-12">Dec 2026</time></p>
+          <p class="job-description">Co-founded the marketplace and contributed to frontend and backend development,
+            database design, and maintenance. Used OpenAI Codex and GitHub Copilot to speed up development and
+            troubleshooting across marketplace features, internal tools, and background jobs.</p>
         </article>
         <article class="job">
           <div>
             <h3>Sulit.com.ph / OLX Philippines</h3>
             <p class="job-role">Senior Software Engineer</p>
           </div>
-          <time datetime="2011">2011—2018</time>
-          <p class="job-description">Built and optimized platform features, collaborated with Product and UI/UX to
-            maintain
-            the Philippines’ leading online classifieds platform through its rebrand to OLX.</p>
+          <p class="job-dates"><time datetime="2011-05">May 2011</time>–<time datetime="2018-09">Sep 2018</time></p>
+          <p class="job-description">Worked with Product and UI/UX to turn designs into production features and improve
+            application performance and code quality for the classifieds platform through its rebrand to OLX.</p>
         </article>
         <article class="job">
           <div>
             <h3>KFC Philippines</h3>
             <p class="job-role">Lead Solutions Engineer</p>
           </div>
-          <time datetime="2006">2006—2011</time>
-          <p class="job-description">Led delivery of internal ordering and back-of-house applications, partnering with
-            the Chief Solutions Architect on system design and improvements.</p>
+          <p class="job-dates"><time datetime="2006-11">Nov 2006</time>–<time datetime="2011-05">May 2011</time></p>
+          <p class="job-description">Led the development team that built and maintained internal ordering and
+            back-of-house
+            applications. Partnered with the Chief Solutions Architect on system design and performance improvements.
+          </p>
         </article>
         <article class="job">
           <div>
             <h3>Department of Labor and Employment</h3>
             <p class="job-role">IT Staff</p>
           </div>
-          <time datetime="2006">2006</time>
+          <p class="job-dates"><time datetime="2006-01">Jan 2006</time>–<time datetime="2006-11">Nov 2006</time></p>
           <p class="job-description">Developed features and operational reports for Phil-Jobs.net, a government portal
-            connecting job seekers with registered employers.</p>
+            connecting job seekers with registered employers. Improved recruitment workflows and job matching.</p>
         </article>
       </div>
     </section>
@@ -816,28 +864,61 @@
         <p class="mono eyebrow">Toolbox</p>
         <h2 id="skills-title">Technical skills</h2>
       </div>
-      <div class="skills-grid" aria-label="Technical technology icons">
-        <div class="skill-card"><i class="devicon-php-plain colored" aria-hidden="true"></i><span>PHP</span></div>
-        <div class="skill-card"><i class="devicon-laravel-original colored" aria-hidden="true"></i><span>Laravel</span>
+      <div>
+        <div class="skills-grid">
+          <div class="skill-card"><i class="devicon-php-plain colored" aria-hidden="true"></i><span>PHP</span></div>
+          <div class="skill-card"><i class="devicon-laravel-original colored"
+              aria-hidden="true"></i><span>Laravel</span>
+          </div>
+          <div class="skill-card"><i class="devicon-javascript-plain colored"
+              aria-hidden="true"></i><span>JavaScript</span></div>
+          <div class="skill-card"><i class="devicon-react-original colored" aria-hidden="true"></i><span>React</span>
+          </div>
+          <div class="skill-card"><i class="devicon-meteor-plain colored" aria-hidden="true"></i><span>MeteorJS</span>
+          </div>
+          <div class="skill-card"><i class="devicon-mysql-original colored" aria-hidden="true"></i><span>MySQL</span>
+          </div>
+          <div class="skill-card"><i class="devicon-mongodb-plain colored" aria-hidden="true"></i><span>MongoDB</span>
+          </div>
+          <div class="skill-card"><i class="devicon-redis-plain colored" aria-hidden="true"></i><span>Redis</span></div>
+          <div class="skill-card"><i class="devicon-amazonwebservices-plain-wordmark colored"
+              aria-hidden="true"></i><span>AWS</span></div>
+          <div class="skill-card"><i class="devicon-digitalocean-original colored"
+              aria-hidden="true"></i><span>DigitalOcean</span></div>
+          <div class="skill-card"><i class="devicon-git-plain colored" aria-hidden="true"></i><span>Git</span></div>
+          <div class="skill-card"><i class="devicon-elasticsearch-plain colored"
+              aria-hidden="true"></i><span>Elasticsearch</span></div>
+          <div class="skill-card"><i class="devicon-nodejs-plain colored" aria-hidden="true"></i><span>Node.js</span>
+          </div>
+          <div class="skill-card"><i class="devicon-cakephp-plain colored" aria-hidden="true"></i><span>CakePHP</span>
+          </div>
+          <div class="skill-card"><span>Algolia</span></div>
+          <div class="skill-card"><span>Laravel Forge</span></div>
+          <div class="skill-card"><span>Laravel Nightwatch</span></div>
         </div>
-        <div class="skill-card"><i class="devicon-javascript-plain colored"
-            aria-hidden="true"></i><span>JavaScript</span></div>
-        <div class="skill-card"><i class="devicon-react-original colored" aria-hidden="true"></i><span>React</span>
-        </div>
-        <div class="skill-card"><i class="devicon-meteor-plain colored" aria-hidden="true"></i><span>MeteorJS</span>
-        </div>
-        <div class="skill-card"><i class="devicon-mysql-original colored" aria-hidden="true"></i><span>MySQL</span>
-        </div>
-        <div class="skill-card"><i class="devicon-mongodb-plain colored" aria-hidden="true"></i><span>MongoDB</span>
-        </div>
-        <div class="skill-card"><i class="devicon-redis-plain colored" aria-hidden="true"></i><span>Redis</span></div>
-        <div class="skill-card"><i class="devicon-amazonwebservices-plain-wordmark colored"
-            aria-hidden="true"></i><span>AWS</span></div>
-        <div class="skill-card"><i class="devicon-digitalocean-original colored"
-            aria-hidden="true"></i><span>DigitalOcean</span></div>
-        <div class="skill-card"><i class="devicon-git-plain colored" aria-hidden="true"></i><span>Git</span></div>
-        <div class="skill-card"><i class="devicon-elasticsearch-plain colored"
-            aria-hidden="true"></i><span>Elasticsearch</span></div>
+        <dl class="skill-categories">
+          <div>
+            <dt>APIs and background jobs</dt>
+            <dd>— REST APIs, third-party integrations, Google Maps APIs, MLS integration, Laravel Scheduler and queues
+            </dd>
+          </div>
+          <div>
+            <dt>Payments and billing</dt>
+            <dd>— Payment gateways, subscriptions, and recurring billing</dd>
+          </div>
+          <div>
+            <dt>Architecture and optimization</dt>
+            <dd>— System and database design, legacy modernization, and query optimization</dd>
+          </div>
+          <div>
+            <dt>Technical leadership</dt>
+            <dd>— Team leadership, technical design and code reviews, and cross-functional collaboration</dd>
+          </div>
+          <div>
+            <dt>AI tools</dt>
+            <dd>— OpenAI Codex and GitHub Copilot</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
