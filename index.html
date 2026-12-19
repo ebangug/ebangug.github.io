@@ -455,7 +455,7 @@
       margin-block: 1rem;
     }
 
-    .job-highlights li + li {
+    .job-highlights li+li {
       margin-top: .65rem;
     }
 
@@ -495,6 +495,17 @@
       color: var(--muted);
     }
 
+    .tool-group+.tool-group {
+      margin-top: 1.25rem;
+    }
+
+    .tool-group h4 {
+      margin: 0 0 .55rem;
+      color: var(--muted);
+      font-size: .9rem;
+      font-weight: 700;
+    }
+
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -502,7 +513,7 @@
     }
 
     .skill-card {
-      min-height: 96px;
+      min-height: 84px;
       display: flex;
       flex-direction: column;
       justify-content: center;
@@ -523,6 +534,22 @@
     .skill-card i {
       color: var(--text);
       font-size: 1.65rem;
+    }
+
+    .tool-logo-monochrome {
+      filter: invert(1);
+    }
+
+    html[data-theme="light"] .tool-logo-monochrome {
+      filter: none;
+    }
+
+    .tool-symbol-server {
+      color: #3b9965;
+    }
+
+    .tool-symbol-monitor {
+      color: #527ee6;
     }
 
     .skill-card span {
@@ -776,7 +803,7 @@
         <p class="availability mono">Summary</p>
         <p>I’m a Senior Software Engineer with over 20 years of experience building and maintaining production web
           applications. I specialize in full-stack development, API integrations, database design, and system
-          architecture using PHP, Laravel, JavaScript, React.js, Node.js, Meteor.js, MySQL, and MongoDB. My work spans
+          architecture using PHP, Laravel, JavaScript, Node.js, Meteor.js, React, MySQL, and MongoDB. My work spans
           marketplaces, payments, subscriptions, and enterprise applications, with a focus on modernizing legacy
           systems and improving database performance.</p>
         <div class="links">
@@ -802,7 +829,8 @@
         <div>
           <dt>Partner seller scoring</dt>
           <dd>Built a scoring system that ranks partner sellers using behavior and transaction signals to prioritize
-            buyer lead routing. A database-backed event queue deduplicates events and recalculates scores in batches.</dd>
+            buyer lead routing. A database-backed event queue deduplicates events and recalculates scores in batches.
+          </dd>
         </div>
         <div>
           <dt>Customer Lifecycle Management (CLM)</dt>
@@ -910,44 +938,109 @@
       <div class="toolbox">
         <section aria-labelledby="technologies-title">
           <h3 id="technologies-title">Technologies &amp; tools I’ve used</h3>
-          <div class="skills-grid">
-            <div class="skill-card"><i class="devicon-php-plain colored" aria-hidden="true"></i><span>PHP</span></div>
-            <div class="skill-card"><i class="devicon-laravel-original colored"
-                aria-hidden="true"></i><span>Laravel</span>
+          <div class="tool-group">
+            <h4>PHP development</h4>
+            <div class="skills-grid">
+              <div class="skill-card"><i class="devicon-php-plain colored" aria-hidden="true"></i><span>PHP</span></div>
+              <div class="skill-card"><i class="devicon-laravel-original colored"
+                  aria-hidden="true"></i><span>Laravel</span>
+              </div>
+              <div class="skill-card"><i class="devicon-cakephp-plain colored"
+                  aria-hidden="true"></i><span>CakePHP</span>
+              </div>
             </div>
-            <div class="skill-card"><i class="devicon-javascript-plain colored"
-                aria-hidden="true"></i><span>JavaScript</span></div>
-            <div class="skill-card"><i class="devicon-react-original colored" aria-hidden="true"></i><span>React</span>
+          </div>
+          <div class="tool-group">
+            <h4>JavaScript development</h4>
+            <div class="skills-grid">
+              <div class="skill-card"><i class="devicon-javascript-plain colored"
+                  aria-hidden="true"></i><span>JavaScript</span></div>
+              <div class="skill-card"><i class="devicon-nodejs-plain colored"
+                  aria-hidden="true"></i><span>Node.js</span>
+              </div>
+              <div class="skill-card"><i class="devicon-meteor-plain colored"
+                  aria-hidden="true"></i><span>MeteorJS</span>
+              </div>
+              <div class="skill-card"><i class="devicon-react-original colored"
+                  aria-hidden="true"></i><span>React</span>
+              </div>
+              <div class="skill-card">
+                <img src="assets/toolbox/inertia.svg" alt="" width="26" height="26">
+                <span>Inertia.js</span>
+              </div>
             </div>
-            <div class="skill-card"><i class="devicon-meteor-plain colored" aria-hidden="true"></i><span>MeteorJS</span>
+          </div>
+          <div class="tool-group">
+            <h4>Databases &amp; caching</h4>
+            <div class="skills-grid">
+              <div class="skill-card"><i class="devicon-mysql-original colored"
+                  aria-hidden="true"></i><span>MySQL</span>
+              </div>
+              <div class="skill-card"><i class="devicon-postgresql-plain colored"
+                  aria-hidden="true"></i><span>PostgreSQL</span></div>
+              <div class="skill-card"><i class="devicon-mongodb-plain colored"
+                  aria-hidden="true"></i><span>MongoDB</span>
+              </div>
+              <div class="skill-card"><i class="devicon-redis-plain colored" aria-hidden="true"></i><span>Redis</span>
+              </div>
             </div>
-            <div class="skill-card"><i class="devicon-mysql-original colored" aria-hidden="true"></i><span>MySQL</span>
+          </div>
+          <div class="tool-group">
+            <h4>Search &amp; mapping</h4>
+            <div class="skills-grid">
+              <div class="skill-card"><i class="devicon-elasticsearch-plain colored"
+                  aria-hidden="true"></i><span>Elasticsearch</span></div>
+              <div class="skill-card">
+                <img src="assets/toolbox/algolia.svg" alt="" width="26" height="26">
+                <span>Algolia</span>
+              </div>
+              <div class="skill-card">
+                <img src="assets/toolbox/googlemaps.svg" alt="" width="26" height="26">
+                <span>Google Maps APIs</span>
+              </div>
             </div>
-            <div class="skill-card"><i class="devicon-mongodb-plain colored" aria-hidden="true"></i><span>MongoDB</span>
+          </div>
+          <div class="tool-group">
+            <h4>Cloud, deployment &amp; monitoring</h4>
+            <div class="skills-grid">
+              <div class="skill-card"><i class="devicon-amazonwebservices-plain-wordmark colored"
+                  aria-hidden="true"></i><span>AWS</span></div>
+              <div class="skill-card"><i class="devicon-digitalocean-original colored"
+                  aria-hidden="true"></i><span>DigitalOcean</span></div>
+              <div class="skill-card">
+                <svg class="tool-symbol-server" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true" focusable="false">
+                  <rect x="3" y="3" width="18" height="8" rx="2" />
+                  <rect x="3" y="13" width="18" height="8" rx="2" />
+                  <path d="M7 7h.01M7 17h.01" />
+                </svg>
+                <span>Laravel Forge</span>
+              </div>
+              <div class="skill-card">
+                <svg class="tool-symbol-monitor" width="26" height="26" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"
+                  aria-hidden="true" focusable="false">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="M6 12h3l2-4 2 8 2-4h3" />
+                </svg>
+                <span>Laravel Nightwatch</span>
+              </div>
             </div>
-            <div class="skill-card"><i class="devicon-redis-plain colored" aria-hidden="true"></i><span>Redis</span>
+          </div>
+          <div class="tool-group">
+            <h4>Version control &amp; AI tools</h4>
+            <div class="skills-grid">
+              <div class="skill-card"><i class="devicon-git-plain colored" aria-hidden="true"></i><span>Git</span></div>
+              <div class="skill-card">
+                <img class="tool-logo-monochrome" src="assets/toolbox/openai.svg" alt="" width="26" height="26">
+                <span>OpenAI Codex</span>
+              </div>
+              <div class="skill-card">
+                <img src="assets/toolbox/githubcopilot.svg" alt="" width="26" height="26">
+                <span>GitHub Copilot</span>
+              </div>
             </div>
-            <div class="skill-card"><i class="devicon-amazonwebservices-plain-wordmark colored"
-                aria-hidden="true"></i><span>AWS (EC2, S3)</span></div>
-            <div class="skill-card"><i class="devicon-digitalocean-original colored"
-                aria-hidden="true"></i><span>DigitalOcean</span></div>
-            <div class="skill-card"><i class="devicon-git-plain colored" aria-hidden="true"></i><span>Git</span></div>
-            <div class="skill-card"><i class="devicon-elasticsearch-plain colored"
-                aria-hidden="true"></i><span>Elasticsearch</span></div>
-            <div class="skill-card"><i class="devicon-nodejs-plain colored" aria-hidden="true"></i><span>Node.js</span>
-            </div>
-            <div class="skill-card"><i class="devicon-cakephp-plain colored" aria-hidden="true"></i><span>CakePHP</span>
-            </div>
-            <div class="skill-card"><i class="devicon-postgresql-plain colored"
-                aria-hidden="true"></i><span>PostgreSQL</span></div>
-            <div class="skill-card"><span>Algolia</span></div>
-            <div class="skill-card"><span>Laravel Forge</span></div>
-            <div class="skill-card"><span>Laravel Nightwatch</span></div>
-            <div class="skill-card"><span>Google Maps APIs</span></div>
-            <div class="skill-card"><span>Xendit</span></div>
-            <div class="skill-card"><span>PayMongo</span></div>
-            <div class="skill-card"><span>OpenAI Codex</span></div>
-            <div class="skill-card"><span>GitHub Copilot</span></div>
           </div>
         </section>
         <section aria-labelledby="applied-skills-title">
@@ -955,8 +1048,9 @@
           <dl class="skill-areas">
             <div>
               <dt>Full-stack development &amp; integrations</dt>
-              <dd>Frontend and backend development, RESTful APIs, third-party and MLS integrations, and background
-                job processing with Laravel Scheduler and queues.</dd>
+              <dd>Frontend and backend development, reusable React components, RESTful APIs, third-party and MLS
+                integrations, search integration, address geocoding, and background jobs with Laravel Scheduler
+                and queues.</dd>
             </div>
             <div>
               <dt>Payment integrations</dt>
@@ -964,8 +1058,14 @@
             </div>
             <div>
               <dt>Architecture &amp; performance</dt>
-              <dd>System architecture, database design, legacy application modernization, database query optimization,
-                and application performance optimization.</dd>
+              <dd>System architecture, database design, legacy application modernization, slow query analysis,
+                query optimization, database indexing, and application performance optimization.</dd>
+            </div>
+            <div>
+              <dt>Infrastructure &amp; operations</dt>
+              <dd>Managed web and database servers with Laravel Forge and monitored application errors and server
+                performance with Laravel Nightwatch. Migrated servers to AWS, managed EC2 recovery using Amazon
+                Machine Images (AMIs), and automated database backups to Amazon S3.</dd>
             </div>
             <div>
               <dt>Technical leadership &amp; collaboration</dt>
